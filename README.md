@@ -4,7 +4,6 @@ An interactive Power BI dashboard that analyses the 2018 sales of an e-commerce 
  
 ![Dashboard preview](dashboard.png)
  
-[Watch the dashboard demo](demo.mp4)
  
 ## Objective
  
